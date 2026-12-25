@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">
+<rect width="640" height="520" fill="#f1f1ef"/>
+<rect x="120" y="20" width="400" height="96" fill="#0b0b0b"/>
+<path d="M128 36h384" stroke="#4a4a47" stroke-width="2"/>
+<path d="M128 52h384" stroke="#4a4a47" stroke-width="2"/>
+<path d="M128 68h384" stroke="#4a4a47" stroke-width="2"/>
+<path d="M128 84h384" stroke="#4a4a47" stroke-width="2"/>
+<path d="M128 100h384" stroke="#4a4a47" stroke-width="2"/>
+<rect x="120" y="404" width="400" height="96" fill="#0b0b0b"/>
+<path d="M128 420h384" stroke="#4a4a47" stroke-width="2"/>
+<path d="M128 436h384" stroke="#4a4a47" stroke-width="2"/>
+<path d="M128 452h384" stroke="#4a4a47" stroke-width="2"/>
+<path d="M128 468h384" stroke="#4a4a47" stroke-width="2"/>
+<path d="M128 484h384" stroke="#4a4a47" stroke-width="2"/>
+<rect x="20" y="128" width="96" height="264" fill="#0b0b0b"/>
+<path d="M36 136v248" stroke="#4a4a47" stroke-width="2"/>
+<path d="M52 136v248" stroke="#4a4a47" stroke-width="2"/>
+<path d="M68 136v248" stroke="#4a4a47" stroke-width="2"/>
+<path d="M84 136v248" stroke="#4a4a47" stroke-width="2"/>
+<path d="M100 136v248" stroke="#4a4a47" stroke-width="2"/>
+<rect x="524" y="128" width="96" height="264" fill="#0b0b0b"/>
+<path d="M540 136v248" stroke="#4a4a47" stroke-width="2"/>
+<path d="M556 136v248" stroke="#4a4a47" stroke-width="2"/>
+<path d="M572 136v248" stroke="#4a4a47" stroke-width="2"/>
+<path d="M588 136v248" stroke="#4a4a47" stroke-width="2"/>
+<path d="M604 136v248" stroke="#4a4a47" stroke-width="2"/>
+<polygon points="447.5,312.8 372.8,387.5 267.2,387.5 192.5,312.8 192.5,207.2 267.2,132.5 372.8,132.5 447.5,207.2" fill="#e3b91c"/><polygon points="408.7,296.7 356.7,348.7 283.3,348.7 231.3,296.7 231.3,223.3 283.3,171.3 356.7,171.3 408.7,223.3" fill="#fff" stroke="#0b0b0b" stroke-width="7"/>
+<text x="320" y="268" font-size="24">Cage</text>
+<text x="320" y="150" font-size="17">Bord de cage</text>
+<rect x="262" y="51" width="116" height="34" fill="#0b0b0b"/><text x="320" y="75" font-size="19" fill="#fff">Tribune</text>
+<rect x="262" y="435" width="116" height="34" fill="#0b0b0b"/><text x="320" y="459" font-size="19" fill="#fff">Tribune</text>
+<g transform="translate(68 260) rotate(-90)"><rect x="-58" y="-17" width="116" height="34" fill="#0b0b0b"/><text y="7" font-size="19" fill="#fff">Tribune</text></g>
+<g transform="translate(572 260) rotate(-90)"><rect x="-58" y="-17" width="116" height="34" fill="#0b0b0b"/><text y="7" font-size="19" fill="#fff">Tribune</text></g>
+</svg>

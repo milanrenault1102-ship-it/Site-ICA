@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulaire de réservation | ICA Final 8</title>
+  <meta name="description" content="Réservez vos places pour le Final 8 de MMA amateur à Paris, les 22 et 23 mai 2027. Formulaire en 2 minutes, réponse sous 48 h.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="contenu">
+      <a class="marque" href="index.html">ICA Final 8</a>
+      <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav aria-label="Menu principal">
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="evenement.html">Événement</a></li>
+          <li><a href="combats.html">Combats</a></li>
+          <li><a href="tarifs.html">Tarifs et accès</a></li>
+          <li><a href="informations.html">Informations</a></li>
+          <li class="menu-billet"><a href="formulaire.html" aria-current="page">Billetterie</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="titre-page">
+      <div class="contenu">
+        <h1>Réservez votre place</h1>
+        <p>Remplissez le formulaire pour bloquer vos places au Final 8. Vous recevez sous 48&nbsp;h une confirmation par e-mail, avec le lien de paiement et le plan d'accès.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="contenu duo haut">
+        <div class="reserver">
+          <h2>Deux minutes suffisent</h2>
+          <p>Samedi à 10&nbsp;€, dimanche en tribune à 18&nbsp;€ ou au bord de la cage à 35&nbsp;€.</p>
+          <p><a class="bouton" href="https://docs.google.com/forms/d/e/1FAIpQLSendabQOWpyFTH2ErwUP4PBvKqP031wInZjfkG4xzlq_gvmbw/viewform" target="_blank" rel="noopener">Ouvrir le formulaire de réservation</a></p>
+          <p class="note">Le formulaire s'ouvre dans un nouvel onglet. Aucun paiement n'est demandé à cette étape.</p>
+        </div>
+        <div>
+          <h2>Comment ça marche</h2>
+          <ol class="etapes">
+            <li><strong>Vous choisissez</strong> votre journée, votre catégorie et le nombre de places.</li>
+            <li><strong>Nous répondons sous 48&nbsp;h</strong> et gardons vos places pendant 5 jours.</li>
+            <li><strong>Vous payez en ligne</strong> et recevez votre billet électronique.</li>
+          </ol>
+          <p>Vous hésitez encore ? <a href="tarifs.html">Comparez les tarifs</a> ou <a href="combats.html">regardez les combats</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gris">
+      <div class="contenu">
+        <h2>Vos données restent entre nous</h2>
+        <p>Vos réponses servent uniquement à traiter votre réservation et, si vous le demandez, à vous envoyer la newsletter. Elles sont conservées trois mois après l'événement et ne sont jamais revendues.</p>
+        <p>Vous pouvez les consulter, les corriger ou les faire supprimer en écrivant à <a href="mailto:contact@ica-final8.example">contact@ica-final8.example</a>. <a href="informations.html#rgpd">Lire le détail</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="contenu">
+      <div class="grille">
+        <div>
+          <a class="marque" href="index.html">ICA Final 8</a>
+          <p>Île-de-France Combat Académie, organisation de MMA amateur.</p>
+        </div>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="evenement.html">Événement</a></li>
+          <li><a href="combats.html">Combats</a></li>
+          <li><a href="tarifs.html">Tarifs et accès</a></li>
+          <li><a href="informations.html">Informations</a></li>
+          <li><a href="formulaire.html">Billetterie</a></li>
+        </ul>
+        <div>
+          <p>22 et 23 mai 2027, Paris<br><a href="mailto:contact@ica-final8.example">contact@ica-final8.example</a></p>
+          <p><a href="informations.html#rgpd">Données personnelles</a><br><a href="tarifs.html#credits">Crédits et sources des images</a></p>
+        </div>
+      </div>
+      <p class="fictif">Projet étudiant fictif réalisé en M2 STAPS, Université Paris Nanterre. Aucun billet n'est réellement vendu.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile : sans JavaScript, le menu reste simplement toujours visible.
+    const bouton = document.querySelector(".bouton-menu");
+    const menu = document.querySelector(".menu");
+    bouton.addEventListener("click", function () {
+      const ouvert = menu.classList.toggle("ouvert");
+      bouton.setAttribute("aria-expanded", ouvert);
+      bouton.textContent = ouvert ? "Fermer" : "Menu";
+    });
+  </script>
+</body>
+</html>
